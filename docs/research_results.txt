@@ -1,0 +1,59 @@
+n_shades=8, use_gaussian_kernel=False
+0.00  
+9.96 ,
+17.93 !;<>~
+27.89 r?|
+35.86 szIJV
+43.83 ehySU39
+51.80 mR8%&
+59.77 Q@
+" ,;?zS%@"
+
+n_shades=8, use_gaussian_kernel=True
+0.00  
+33.29 /\
+44.84 C
+50.90 k
+54.95 2
+60.49 t
+67.29 4
+92.32 #
+" /Ck2t4#"
+
+n_shades=16, use_gaussian_kernel=False
+0.00  
+5.98 `
+9.96 ,
+13.95 _
+15.94 ":
+19.92 /\
+25.90 +
+29.88 ijtLY7{}
+33.87 *
+37.85 knuF
+41.84 P2
+45.82 a56
+47.81 pqwADEHO0
+51.80 mR8%&
+55.78 MNW#$
+59.77 Q@
+" `,_:/+7*kP6A8#@"
+
+n_shades=16, use_gaussian_kernel=True
+0.00  
+12.06 ^
+32.11 <>
+38.95 r
+43.16 ?
+46.35 Y
+50.09 |
+52.37 z
+54.59 K
+56.24 T
+59.54 bd
+61.69 X
+64.39 e
+67.91 0
+73.55 &
+92.32 #
+" ^<r?Y|zKTbXe0&#"
