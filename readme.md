@@ -6,7 +6,8 @@ A project for rendering images by mapping pixel intensities to a set of characte
 
 The idea behind this project is to implement a kind of filter that, when applied to a grayscale image, returns an (artistic) version of it where pixel intensities are replaced by characters. In other words, low intensity values will be replaced by "light" characters (e.g., `.,-:;`), while high intensity values will be replaced by "dense" ones (e.g., `#$@`).
 
-TODO: picture example
+![Sample input image.](docs/sample-image-gray.jpeg)
+![Sample output image.](docs/sample-image-char.jpeg)
 
 Additionally, two modules are provided. The first is a sample application where a user can experiment by changing the character set, the font, and its size, and visualize the results of applying the filter to a video stream. The second module allows the user to discover "interesting" mappings between pixel intensity values and the given set of characters, based on the selected font.
 
@@ -28,7 +29,15 @@ The `sample_app.py` module can be used to see how the filter does work. It allow
 
 Also, user can alternate between three modes: `normal`, `equalize`, and `normalize`, in order to preprocess the input grayscale video frame. Lastly, user can also alternate input/output foreground and background colors (i.e., white characters over a black background, or black characters over a white background).
 
-TODO: picture example
+*Sample 1 - White characters over a black background*
+
+![Sample input video.](docs/sample-video1-gray.gif)
+![Sample output video.](docs/sample-video1-char.gif)
+
+*Sample 2 - Black characters over a white background*
+
+![Sample input video.](docs/sample-video2-gray.gif)
+![Sample output video.](docs/sample-video2-char.gif)
 
 ### Usage
 
